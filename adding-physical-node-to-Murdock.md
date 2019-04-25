@@ -11,7 +11,7 @@ On RasPi:
 
 - make sure all tools are installed and permissions configured so the murdock user can flash the board
 - ```sudo ssh ci.riot-os.org```, check fingerprint, type "yes" (populate host key cache)
-- ```sudo start sshtun@murdock-slave```, ```sudo enable sshtun@murdock-slave```
+- ```sudo systemctl start sshtun@murdock-slave && sudo systemctl enable sshtun@murdock-slave```
 - ```sudo su -s /bin/bash murdock -c "git cache init"```
 - add a file ```/etc/default/dwqw@$board-name``` (e.g., ```/etc/default/dwqw@samr21-xpro```):
 
